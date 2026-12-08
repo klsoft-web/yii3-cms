@@ -1,0 +1,12 @@
+# Ignore everything
+*
+
+# except:
+
+!/assets
+!/config
+!/public
+!/src
+!yii
+!composer.json
+!.env*
