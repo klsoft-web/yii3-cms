@@ -102,6 +102,9 @@ The routes for the administrative part:
 ```php
 //config/routes.php
 
+use Yiisoft\Router\Group;
+use Yiisoft\Router\Route;
+
 return [
     Group::create(prefix: '/admin')
         ->routes(
