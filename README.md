@@ -20,12 +20,11 @@ composer create-project klsoft/yii3-cms my_site
 cd my_site
 ```
 2. Configure the Doctrine connection in the `config/common/params.php`.
-3. Set the `encryptorKey` parameter in the `config/web/params.php`.
-4. Create and initialise the database schema:
+3. Create and initialise the database schema:
 ```bash
 ./yii init
 ```
-5. To run the application:
+4. To run the application:
 ```bash
 ./yii serve
 ```
@@ -43,12 +42,11 @@ To achieve the best performance, use the [Swoole](https://github.com/swoole/swoo
 
  1. Clone the repository.
  2. Uncomment the line `'host' => 'mysql'` in the `config/common/params.php`
- 3. Set the `encryptorKey` parameter in the `config/web/params.php`.
- 4. Start the application: 
+ 3. Start the application: 
     ```bash 
     docker compose up -d 
     ```
- 5. Create and initialise the database schema:
+ 4. Create and initialise the database schema:
     ```bash 
     docker compose exec app ./yii init 
     ```
