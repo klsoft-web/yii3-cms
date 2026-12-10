@@ -36,7 +36,7 @@ To run the application using the specified options:
 Open your browser to the URL [http://localhost:8080](http://localhost:8080)
 
 If you would prefer to use a different web server, please refer to the [Configuring web servers](https://yiisoft.github.io/docs/cookbook/configuring-webservers/general.html) section.
-To achieve the best performance, use the [Swoole](https://github.com/swoole/swoole-src) HTTP server via the [klsoft-web/yii3-swoole](https://github.com/klsoft-web/yii3-swoole) package.
+To achieve [the best performance](https://dev.to/klsoft/benchmark-testing-of-frankenphp-vs-swoole-in-yii-3-88i), use the [Swoole](https://github.com/swoole/swoole-src) HTTP server via the [klsoft-web/yii3-swoole](https://github.com/klsoft-web/yii3-swoole) package.
 
 ## How to use with Docker
 
