@@ -53,6 +53,10 @@ To achieve [the best performance](https://dev.to/klsoft/benchmark-testing-of-fra
 
 Open your browser to the URL [http://localhost:8080](http://localhost:8080)
 
+## Demo data
+
+The  [klsoft/yii3-cms-demo-data](https://github.com/klsoft-web/yii3-cms-demo-data) package provides demo data for the Yii3 CMS, making it easier for new users to get started.
+
 ## Yii3 CMS Structure
 
 The Yii3 CMS has two default parts: public and administrative. The public part is provided by the [klsoft-web/yii3-cms-site-bootstrap5](https://github.com/klsoft-web/yii3-cms-site-bootstrap5) package. The administrative part is provided by the [klsoft-web/yii3-cms-admin-bootstrap5](https://github.com/klsoft-web/yii3-cms-admin-bootstrap5) package.
