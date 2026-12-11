@@ -72,6 +72,8 @@ The parameters for the public part:
 ```php
 //config/params.php
 
+use Klsoft\Yii3CmsSiteBootstrap5\Presentation\NotFound\NotFoundHandler;
+
 return [
     'klsoft/yii3-cms' => [
         'routes' => [
