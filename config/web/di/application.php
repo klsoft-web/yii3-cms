@@ -8,23 +8,18 @@ use Yiisoft\Assets\AssetManager;
 use Yiisoft\Assets\AssetLoaderInterface;
 use Yiisoft\Assets\AssetConverterInterface;
 use Yiisoft\Assets\AssetRegistrar;
-use Yiisoft\Csrf\CsrfTokenMiddleware;
 use Yiisoft\Definitions\DynamicReference;
 use Yiisoft\Definitions\Reference;
-use Yiisoft\ErrorHandler\Middleware\ErrorCatcher;
 use Yiisoft\Input\Http\HydratorAttributeParametersResolver;
 use Yiisoft\Input\Http\RequestInputParametersResolver;
 use Yiisoft\Middleware\Dispatcher\CompositeParametersResolver;
 use Yiisoft\Middleware\Dispatcher\MiddlewareDispatcher;
 use Yiisoft\Middleware\Dispatcher\ParametersResolverInterface;
-use Yiisoft\RequestProvider\RequestCatcherMiddleware;
 use Yiisoft\Router\Middleware\Router;
-use Yiisoft\Session\SessionMiddleware;
 use Yiisoft\Access\AccessCheckerInterface;
 use Yiisoft\Auth\AuthenticatorInterface;
 use Yiisoft\Yii\Auth\Session\Authenticator;
 use Yiisoft\Yii\Auth\Session\AuthManager;
-use Yiisoft\Yii\Auth\Session\Login\Cookie\CookieLoginMiddleware;
 use Yiisoft\Yii\Http\Application;
 use Yiisoft\Yii\Http\Handler\UnhandledRequestHandler;
 use Yiisoft\Yii\View\Renderer\WebViewRenderer;
@@ -38,11 +33,6 @@ return [
                 'class' => MiddlewareDispatcher::class,
                 'withMiddlewares()' => [
                     [
-                        ErrorCatcher::class,
-                        SessionMiddleware::class,
-                        CookieLoginMiddleware::class,
-                        CsrfTokenMiddleware::class,
-                        RequestCatcherMiddleware::class,
                         Router::class,
                     ],
                 ],
