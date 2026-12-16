@@ -106,11 +106,24 @@ The routes for the administrative part:
 ```php
 //config/routes.php
 
+use Klsoft\Yii3Authz\Middleware\Authorization;
+use Yiisoft\Csrf\CsrfTokenMiddleware;
+use Yiisoft\ErrorHandler\Middleware\ErrorCatcher;
 use Yiisoft\Router\Group;
 use Yiisoft\Router\Route;
+use Yiisoft\Session\SessionMiddleware;
+use Yiisoft\Yii\Auth\Session\Login\Cookie\CookieLoginMiddleware;
 
 return [
     Group::create(prefix: '/admin')
+        ->prependMiddleware(
+            ErrorCatcher::class,
+            SessionMiddleware::class,
+            CookieLoginMiddleware::class,
+            CsrfTokenMiddleware::class,
+            Authentication::class,
+            Authorization::class
+        )
         ->routes(
             // ...        
         ),
