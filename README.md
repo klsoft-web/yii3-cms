@@ -60,7 +60,7 @@ The [klsoft/yii3-cms-demo-data](https://github.com/klsoft-web/yii3-cms-demo-data
 ## Yii3 CMS Structure
 
 The Yii3 CMS has two default parts: public and administrative. The public part is provided by the [klsoft-web/yii3-cms-site-bootstrap5](https://github.com/klsoft-web/yii3-cms-site-bootstrap5) package. The administrative part is provided by the [klsoft-web/yii3-cms-admin-bootstrap5](https://github.com/klsoft-web/yii3-cms-admin-bootstrap5) package.
-You can replace either of these parts using the [Composer](https://getcomposer.org/) package manager. First install the new part with the `composer require new-part` command, then remove the old part with the `composer remove old-part` command.
+You can replace either of these parts using the [Composer](https://getcomposer.org/) package manager. First install the new part with the `composer require new-part` command. Then, remove the old part with the `composer remove old-part` command.  Alternatively, you can combine these two commands into one line using the control operator `&&`: `composer require new-part && composer remove old-part`.
 
 ## Developing a package for the Yii3 CMS
 
